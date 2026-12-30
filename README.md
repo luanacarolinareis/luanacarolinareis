@@ -67,7 +67,3 @@
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-%23000000.svg?style=flat&logo=kalilinux&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-004275?style=flat)
-
-<br>
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/luanacarolina"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/luanacarolina" /></a></p><br><br>
